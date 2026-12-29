@@ -1,0 +1,11 @@
+Order_ID,Customer_Name,Product,Region,Order_Date,Quantity,Sales,,Missing Values
+101,sonia,Mobile,Delhi,2026-01-05,2,30000,,1
+102,Rahul,Laptop,delhi,05/01/2026,1,55000,,1
+103,PRIYA,Tablet,Mumbai,2026-01-07,3,45000,,1
+104,Amit,Mobile,Delhi,2026-01-08,2,30000,,
+105,Riya,Laptop,MUMBAI,2026-01-09,1,55000,,
+106,Rahul,Laptop,delhi,05/01/2026,1,55000,,
+107,,Tablet,Delhi,2026-01-11,2,30000,,
+108,Neha,Mobile,,2026-01-12,1,15000,,
+109,Karan,Tablet,Mumbai,,2,30000,,
+110,sonia,Mobile,Delhi,2026-01-05,2,30000,,

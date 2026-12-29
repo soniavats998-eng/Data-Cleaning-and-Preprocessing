@@ -1,0 +1,7 @@
+Cleaning Activity,Status,Details
+Missing Values,Completed,Identified and handled missing values
+Duplicate Check,Completed,Potential duplicate records reviewed
+Text Standardization,Completed,Names and regions standardized
+Date Formatting,Completed,Consistent date format applied
+Column Renaming,Completed,Column headings renamed
+Data Types,Completed,Data types checked and formatted
